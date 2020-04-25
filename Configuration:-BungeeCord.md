@@ -16,10 +16,6 @@ These files are used to configure MaSuiteCore.
 
 ***
 
-# Descriptions
-
-
-## config.yml
 ### `database`
 This section is used to specifying database credentials
 * **`name`** - the name of the database
@@ -50,7 +46,6 @@ teleportation-delay: 750
 
 ***
 
-## messages.yml
 ### `player-not-found`
 This messages is used to inform when player is not online. Eg. trying to teleport them.
 
