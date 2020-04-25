@@ -19,8 +19,8 @@ These files are used to configure MaSuiteCore.
 ### `database`
 This section is used to specifying database credentials
 * **`name`** - the name of the database
-* **`address`** - the address of the database, eg. 127.0.0.1 or localhost
-* **`port`** - the port of the database, eg. 3306
+* **`address`** - the address of the database
+* **`port`** - the port of the database
 * **`username`** - the username to be used
 * **`password`** - the password to be used
 
