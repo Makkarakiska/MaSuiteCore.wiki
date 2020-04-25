@@ -47,7 +47,7 @@ teleportation-delay: 750
 ***
 
 ### `player-not-found`
-This messages is used to inform when player is not online. Eg. trying to teleport them.
+This message is used to inform when player is not online. Eg. trying to teleport them.
 
 ###### Example
 ```YAML
