@@ -6,7 +6,7 @@
 * [Command Usage](https://github.com/masagameplay/MaSuiteCore/wiki/Command-Usage)
     * [General Commands](https://github.com/masagameplay/MaSuiteCore/wiki/Command-Usage:-General)
 * [Permissions](https://github.com/masagameplay/MaSuiteCore/wiki/Permissions)
-* [Configuration](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration)
+* Configuration
     * [BungeeCord](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration:-BungeeCord)
     * [Spigot](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration:-Spigot)
 ### Migration
