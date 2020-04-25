@@ -8,7 +8,7 @@ These files are used to configure MaSuiteCore.
 | Messages | [`plugins/MaSuite/messages.yml`](https://github.com/masagameplay/MaSuiteCore/blob/master/src/main/resources/bungee/messages.yml) |
 
 # Index
-### [`config.yml`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration#configyml-1)
+### `config.yml`
 * [`database`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration#database)
 * [`teleportation-delay`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration#teleportation-delay)
 
