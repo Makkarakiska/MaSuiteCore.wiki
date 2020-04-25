@@ -11,6 +11,8 @@ These files are used to configure MaSuiteCore.
 ### `config.yml`
 * [`database`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration#database)
 * [`teleportation-delay`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration#teleportation-delay)
+### `messages.yml`
+* [`player-not-online`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration#player-not-online)
 
 ***
 
@@ -44,6 +46,17 @@ This value (in milliseconds) is used while executing player teleportation after 
 ###### Example
 ```YAML
 teleportation-delay: 750
+```
+
+***
+
+## messages.yml
+### `player-not-found`
+This messages is used to inform when player is not online. Eg. trying to teleport them.
+
+###### Example
+```YAML
+player-not-online: "&cPlayer is not online."
 ```
 
 ***
