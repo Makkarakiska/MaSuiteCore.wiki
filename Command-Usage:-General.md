@@ -8,6 +8,6 @@ This is a list of general commands
 **Permissions:** 
 * `masuite.info` - permission to use this command
 
-**Description:** This command gaves information about versions of MaSuite plugins in Spigot servers.
+**Description:** This command gives information about versions of MaSuite plugins in Spigot servers.
 
 ***
