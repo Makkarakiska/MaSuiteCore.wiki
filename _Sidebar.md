@@ -7,3 +7,4 @@
 * [Permissions](https://github.com/masagameplay/MaSuiteCore/wiki/Permissions)
 * [Configuration](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration)
     * [BungeeCord](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration:-BungeeCord)
+    * [Spigot](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration:-Spigot)
