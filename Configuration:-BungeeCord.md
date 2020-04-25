@@ -54,7 +54,5 @@ This messages is used to inform when player is not online. Eg. trying to telepor
 player-not-online: "&cPlayer is not online."
 ```
 
-***
-
 
 
