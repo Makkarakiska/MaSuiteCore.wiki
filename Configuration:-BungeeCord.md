@@ -9,10 +9,10 @@ These files are used to configure MaSuiteCore.
 
 # Index
 ### `config.yml`
-* [`database`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration#database)
-* [`teleportation-delay`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration#teleportation-delay)
+* [`database`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration:-BungeeCord#database)
+* [`teleportation-delay`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration:-BungeeCord#teleportation-delay)
 ### `messages.yml`
-* [`player-not-online`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration#player-not-online)
+* [`player-not-online`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration:-BungeeCord#player-not-online)
 
 ***
 
