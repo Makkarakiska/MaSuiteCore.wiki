@@ -4,4 +4,3 @@ These permissions are used across MaSuiteCore. For detailed usage please check [
 | Permission node  | Description |
 | ------------- | ------------- |
 | masuite.info | [`/masuite command`](https://github.com/masagameplay/MaSuiteCore/wiki/Command-Usage:-General#masuite) |
-| ------------- | ------------- |
