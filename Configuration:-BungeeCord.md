@@ -46,7 +46,7 @@ teleportation-delay: 750
 
 ***
 
-### `player-not-found`
+### `player-not-online`
 This message is used to inform when player is not online. Eg. trying to teleport them.
 
 ###### Example
